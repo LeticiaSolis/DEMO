@@ -3,10 +3,10 @@ services:
         build:
             context: ./client
         ports: 
-             -"5173:80"
+             - "5173:80"
         restart: unless-stopped
         networks: 
-             -demo-net
+             - demo-net
         
 
 networks:
